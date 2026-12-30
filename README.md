@@ -32,4 +32,4 @@ Outside of school, I serve as Impact Officer at the New Haven Hub of the World E
 
 I'm always happy to connect with people working on interesting problems or exploring similar interests.
 
-[LinkedIn](https://www.linkedin.com/in/maryamizzat/) · [Email (izzatmaryam3@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/maryamizzat/) · [Email](mailto:izzatmaryam3@gmail.com)
